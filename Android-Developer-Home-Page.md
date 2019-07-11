@@ -6,7 +6,7 @@ Welcome to the Magic Lantern Android Developer Wiki. This tool is used to provid
 
 ## Build Instructions
 
-The Magic Lantern Android components are currently developed using the C++ and Java programming languages. This section describes how to build the components for the various technologies targeted by the Magic Lantern SDK and tool chain targeting the Android platform. 
+The Magic Lantern Android components are currently developed using the C++ and Java programming languages. This section describes how to build the components for the various technologies targeted by the Magic Lantern SDK and tool chain for the Android platform. 
 
 ### **Magic Lantern SDK Components**
 
