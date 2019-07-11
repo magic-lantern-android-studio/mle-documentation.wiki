@@ -105,7 +105,7 @@ To build the Magic Lantern Core Math library, ***mlmath.jar***, open the existin
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-math->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mlmath.jar* library will be created in the project's *"app/release"* directory.
 
-Copy the *mlmath.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the *** "~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **core-math**, to copy the jar library:
+Copy the *mlmath.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **core-math**, to copy the jar library:
 
 *** "~/MagicLantern/mle-tools/scripts/stagelibs.py core-math"***
 
