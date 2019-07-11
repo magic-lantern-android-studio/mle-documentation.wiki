@@ -42,7 +42,7 @@ These instructions assume the following:
 * * *
 
 ## Download Source
-The source for the Android Studio projects are currently located on Github under the **Magic Lantern Studio** organization ([https://github.com/magic-lantern-android-studio](https://github.com/magic-lantern-android-studio)).
+The source for the Android Studio projects are currently located on Github under the **Magic Lantern Android Studio** organization ([https://github.com/magic-lantern-android-studio](https://github.com/magic-lantern-android-studio)).
 
 ### Create a Project Directory
 
