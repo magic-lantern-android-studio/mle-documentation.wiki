@@ -88,7 +88,7 @@ Project | Description
 
 ### Retrieve Source Using repo
 
-Alternatively, you can use the "repo" tool from Google (see [repo Installation Instructions]) to download the source.
+Alternatively, you can use the "repo" tool from Google (see [[repo Installation Instructions]]) to download the source.
 ~~~
 $ cd ~/MagicLantern
 $ repo init -u https://github.com/magic-lantern-android-studio/mle-tools.git
