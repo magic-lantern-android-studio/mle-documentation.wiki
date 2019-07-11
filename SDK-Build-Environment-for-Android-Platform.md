@@ -26,7 +26,7 @@ Note: This technique is currently under development and extremely volatile.
 ## Dependencies
 This section identifies dependencies for building the Magic Lantern SDK.
 
-1. **Google's Android Studio**, version 2.1.2 (see [Android Studio Installation] for more details).
+1. **Google's Android Studio**, version 3.4.1 (see [Android Studio Installation](https://developer.android.com/studio) for more details).
 2. **Oracle Java Development Kit (JDK)**, version 1.8.0_91 Required by Android Studio (download from [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)).
 3. **Python**, version 2.7.6
 
