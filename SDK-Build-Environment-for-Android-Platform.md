@@ -108,7 +108,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *mlmath.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **core-math**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py core-math
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py core-math
 ~~~
 
 The output should look like:
@@ -142,7 +143,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *mlert.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **core-runtime**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py core-runtime
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py core-runtime
 ~~~
 
 The output should look like:
@@ -177,7 +179,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *parts.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-base**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py parts-base
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py parts-base
 ~~~
 
 The output should look like:
@@ -213,7 +216,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *mrefs.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-mrefs**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py parts-mrefs
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py parts-mrefs
 ~~~
 
 The output should look like:
@@ -243,7 +247,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *roles.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-roles**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py parts-roles
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py parts-roles
 ~~~
 
 The output should look like:
@@ -273,7 +278,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *props.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-props**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py parts-props
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py parts-props
 ~~~
 
 The output should look like:
@@ -302,7 +308,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *props.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-stages**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py parts-stages
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py parts-stages
 ~~~
 
 The output should look like:
@@ -330,7 +337,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *sets.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-sets**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py parts-sets
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py parts-sets
 ~~~
 
 The output should look like:
@@ -357,7 +365,8 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 Copy the *props.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-actors**, to copy the jar library:
 
 ~~~
-~/MagicLantern/mle-tools/scripts/stagelibs.py parts-actors
+$ cd ~/MagicLantern
+$ ~/MagicLantern/mle-tools/scripts/stagelibs.py parts-actors
 ~~~
 
 The output should look like:
