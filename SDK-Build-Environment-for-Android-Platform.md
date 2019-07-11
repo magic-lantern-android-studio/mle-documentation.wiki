@@ -107,7 +107,9 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 
 Copy the *mlmath.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **core-math**, to copy the jar library:
 
-*** "~/MagicLantern/mle-tools/scripts/stagelibs.py core-math"***
+~~~
+***"~/MagicLantern/mle-tools/scripts/stagelibs.py core-math"***
+~~~
 
 The output should look like:
 
