@@ -151,13 +151,12 @@ The output should look like:
 
 ~~~
 Staging core-runtime...
-	Updating parts-actors
 	Updating parts-base
-	Updating parts-mrefs
 	Updating parts-props
 	Updating parts-roles
 	Updating parts-sets
 	Updating parts-stages
+	Updating parts-actors
 	Updating titles-imagetest
 	Updating titles-modeltest
 	Updating titles-hellocube
