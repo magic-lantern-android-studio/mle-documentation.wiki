@@ -35,4 +35,4 @@ The Android Package will be created in the project's *"app/build/outputs/apk"* d
 
 ## Title Execution
 
-TBD
+The HelloCube title can be executed in an Android Emulator device configured for the Orea Android Platform (26).
