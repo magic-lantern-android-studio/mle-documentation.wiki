@@ -102,8 +102,11 @@ To build the Magic Lantern Core Math library, ***mlmath.jar***, open the existin
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-math->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mlmath.jar* library will be created in the project's *"app/release"* directory.
+
+### Stage Jars
 
 Copy the *mlmath.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **core-math**, to copy the jar library:
 
@@ -137,8 +140,11 @@ To build the Magic Lantern Core Runtime Engine library, ***mlwrt.jar***, open th
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-runtime->core-runtime->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mlert.jar* library will be created in the project's *"app/release"* directory.
+
+### Stage Jars
 
 Copy the *mlert.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **core-runtime**, to copy the jar library:
 
@@ -173,8 +179,11 @@ To build the Magic Lantern Base library, ***parts.jar***, open the existing Andr
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-base->parts-base->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *parts.jar* library will be created in the project's *"app/release"* directory.
+
+### Stage Jars
 
 Copy the *parts.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-base**, to copy the jar library:
 
@@ -210,8 +219,11 @@ To build the Magic Lantern Base library, ***mrefs.jar***, open the existing Andr
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-mrefs->parts-mrefs->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mrefs.jar* library will be created in the project's *"app/release"* directory.
+
+#### Stage Jars
 
 Copy the *mrefs.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-mrefs**, to copy the jar library:
 
@@ -241,8 +253,11 @@ To build the Magic Lantern Base library, ***roles.jar***, open the existing Andr
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-roles->parts-roles->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *roles.jar* library will be created in the project's *"app/release"* directory.
+
+### Copy Jars
 
 Copy the *roles.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-roles**, to copy the jar library:
 
@@ -272,8 +287,11 @@ To build the Magic Lantern Base library, ***props.jar***, open the existing Andr
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-props->parts-props->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *props.jar* library will be created in the project's *"app/release"* directory.
+
+### Copy Jars
 
 Copy the *props.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-props**, to copy the jar library:
 
@@ -302,8 +320,11 @@ To build the Magic Lantern Base library, ***stages.jar***, open the existing And
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-stages->parts-stages->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *stages.jar* library will be created in the project's *"app/release"* directory.
+
+### Copy Jars
 
 Copy the *props.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-stages**, to copy the jar library:
 
@@ -331,8 +352,11 @@ To build the Magic Lantern Base library, ***sets.jar***, open the existing Andro
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-sets->parts-sets->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *sets.jar* library will be created in the project's *"app/release"* directory.
+
+### Stage Jars
 
 Copy the *sets.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-sets**, to copy the jar library:
 
@@ -359,8 +383,11 @@ To build the Magic Lantern Base library, ***actors.jar***, open the existing And
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
+### Export Jars
 
 Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-actors->parts-actors->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *actors.jar* library will be created in the project's *"app/release"* directory.
+
+### Stage Jars
 
 Copy the *props.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-actors**, to copy the jar library:
 
