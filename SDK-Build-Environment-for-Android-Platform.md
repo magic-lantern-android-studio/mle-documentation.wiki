@@ -142,7 +142,7 @@ To build the Magic Lantern Core Runtime Engine library, ***mlwrt.jar***, open th
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-runtime->core-runtime->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mlert.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-runtime->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mlert.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
@@ -181,7 +181,7 @@ To build the Magic Lantern Base library, ***parts.jar***, open the existing Andr
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-base->parts-base->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *parts.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-base->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *parts.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
@@ -221,7 +221,7 @@ To build the Magic Lantern Base library, ***mrefs.jar***, open the existing Andr
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-mrefs->parts-mrefs->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mrefs.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-mrefs->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *mrefs.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
@@ -255,7 +255,7 @@ To build the Magic Lantern Base library, ***roles.jar***, open the existing Andr
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-roles->parts-roles->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *roles.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-roles->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *roles.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
@@ -289,7 +289,7 @@ To build the Magic Lantern Base library, ***props.jar***, open the existing Andr
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-props->parts-props->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *props.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-props->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *props.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
@@ -322,7 +322,7 @@ To build the Magic Lantern Base library, ***stages.jar***, open the existing And
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-stages->parts-stages->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *stages.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-stages->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *stages.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
@@ -354,7 +354,7 @@ To build the Magic Lantern Base library, ***sets.jar***, open the existing Andro
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-sets->parts-sets->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *sets.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-sets->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *sets.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
@@ -385,7 +385,7 @@ To build the Magic Lantern Base library, ***actors.jar***, open the existing And
 
 ### Export Jars
 
-Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-actors->parts-actors->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *actors.jar* library will be created in the project's *"app/release"* directory.
+Export the jar by running the **"exportJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"parts-actors->:app->Tasks->other"** folder. There you should see an *"exportJar"* task; run the task by selecting it (double-click). The *actors.jar* library will be created in the project's *"app/release"* directory.
 
 ### Stage Jars
 
@@ -409,6 +409,10 @@ Staging parts-actors...
 * * *
 
 ## Unit Tests
+Unit tests are available for the following SDK components
+
+* core-math library
+* core-runtime library
 
 * * *
 
