@@ -1,5 +1,7 @@
 This documentation describes how to build and run the Cube Test for the Android target platform. Currently, the build default is configured for the Android Oreo Platform (version 26).
 
+The title simply displays a static, red cube.
+
 ## Table of Contents
 * [Dependencies](#dependencies)
 * [Build Instructions](#build-instructions)
