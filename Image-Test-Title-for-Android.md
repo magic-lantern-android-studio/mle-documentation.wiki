@@ -1,5 +1,7 @@
 This documentation describes how to build and run the Image Test for the Android target platform. Currently, the build default is configured for the Android Oreo Platform (version 26).
 
+The title simply displays the wwlogo.png image file.
+
 ## Table of Contents
 * [Dependencies](#dependencies)<br>
 * [Build Instructions](#build-instructions)<br>
