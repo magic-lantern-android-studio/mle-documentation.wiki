@@ -411,7 +411,7 @@ Staging parts-actors...
 ## Unit Tests
 Unit tests are available for the following SDK components
 
-* [core-math library](core math Unit Tests]
+* [core-math library unit tests](https://github.com/magic-lantern-android-studio/mle-documentation/wiki/core-math-Unit-Tests)
 * core-runtime library
 
 * * *
