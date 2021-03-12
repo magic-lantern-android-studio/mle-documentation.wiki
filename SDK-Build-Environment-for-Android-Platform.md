@@ -203,7 +203,7 @@ The source files may also be exported to a jar by running the **"exportSourcesJa
 
 The **min3d-debug.aar** module may need to be built. If so, then select the **"Make Module 'parts-base.min3d'"** sub-menu item found in the pull-down menu when **"Build"** is selected.
 
-This should build the __parts-base/min3d/build/outputs/aar/min3d-debug.arr__ package.
+This should build the _parts-base/min3d/build/outputs/aar/min3d-debug.arr_ Android archive file.
 
 ### Stage Jars
 
