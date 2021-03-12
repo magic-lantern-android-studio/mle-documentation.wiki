@@ -1,4 +1,4 @@
-This page discusses how to build the Magic Lantern SDK for Android platforms using Android Studio on an Apple Macintosh or Ubuntu 18.04 LTS host development platform. The SDK is built targeting the Android Oreo Platform (version 26).
+This page discusses how to build the Magic Lantern SDK for Android platforms using Android Studio on an Apple Macintosh or Ubuntu 18.04 LTS host development platform. The SDK is built targeting the Android Q Platform (version 29).
 
 Note: A top-level build script does not yet exist for this project.
 
