@@ -26,8 +26,8 @@ Note: A top-level build script does not yet exist for this project.
 ## Dependencies
 This section identifies dependencies for building the Magic Lantern SDK.
 
-1. **Google's Android Studio**, version 3.4.1 (see [Android Studio Installation](https://developer.android.com/studio) for more details).
-2. **Oracle Java Development Kit (JDK)**, version 1.8.0_91 Required by Android Studio (download from [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)).
+1. **Google's Android Studio**, version 4.1.2 (see [Android Studio Installation](https://developer.android.com/studio) for more details).
+2. **Oracle Java Development Kit (JDK)**, version 1.8.0_221 Required by Android Studio (download from [http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)).
 3. **Python**, version 2.7.6
 
 * * *
@@ -68,9 +68,11 @@ $ git clone https://github.com/magic-lantern-android-studio/parts-stages.git
 $ git clone https://github.com/magic-lantern-android-studio/parts-mrefs.git
 $ git clone https://github.com/magic-lantern-android-studio/parts-props.git
 $ git clone https://github.com/magic-lantern-android-studio/titles-imagetest.git
+$ git clone https://github.com/magic-lantern-android-studio/titles-cubetest.git
+$ git clone https://github.com/magic-lantern-android-studio/titles-hellocube.git
 $ git clone https://github.com/magic-lantern-android-studio/mle-tools.git
 ~~~
-You should now have eleven Android Studio projects located in
+You should now have thirteen Android Studio projects located in
 
 Project | Description
 ---------- | ----------      
@@ -84,6 +86,8 @@ Project | Description
 ~/MagicLantern/parts-mrefs | Magic Lantern Media Reference library
 ~/MagicLantern/parts-props | Magic Lantern Properties library
 ~/MagicLantern/titles-imagetest | Magic Lantern Image Test application
+~/MagicLantern/titles-cubetest | Magic Lantern Cube Test application
+~/MagicLantern/titles-hellocube | Magic Lantern HelloCube application
 ~/MagicLantern/mle-tools | Magic Lantern Tools
 
 ### Retrieve Source Using repo
@@ -91,7 +95,7 @@ Project | Description
 Alternatively, you can use the "repo" tool from Google (see [[repo Installation Instructions]]) to download the source.
 ~~~
 $ cd ~/MagicLantern
-$ repo init -u https://github.com/magic-lantern-android-studio/mle-tools.git
+$ repo init -u https://github.com/magic-lantern-android-studio/mle-manifests.git
 $ repo sync
 ~~~
 
