@@ -187,7 +187,7 @@ Staging core-runtime...
 
 ## Build Application Framework Base Library
 
-To build the Magic Lantern Base library, ***parts.jar***, open the Existing Project found at **"~/MagicLantern/parts-base"**. In the Android Studio launch screen, select **"Open an existing Android Studio project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-base"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-base"* project in the **"Project"** window (you may need to expand this Window to see the project). By default, the project should successfully build.
+To build the Magic Lantern Base library, ***parts.jar***, open the existing Android Studio project found at **"~/MagicLantern/parts-base"**. In the Android Studio launch screen, select **"Open an Existing Project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/parts-base"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the *"parts-base"* project in the **"Project"** window (you may need to expand this Window to see the project). By default, the project should successfully build.
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The **"Messages Gradle Sync"** window will display an Error if this is the case.
 
