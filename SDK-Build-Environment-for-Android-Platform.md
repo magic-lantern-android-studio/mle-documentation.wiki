@@ -199,6 +199,12 @@ Export the jar by running the **"exportJar"** Gradle task. To do this, open the 
 
 The source files may also be exported to a jar by running the **"exportSourcesJar"** Gradle task. To do this, open the **"Gradle"** window and navigate to the **"core-math->app->Tasks->other"** folder. There you should see an *"exportSourcesJar"* task; run the task by selecting it (double-click). The *parts-sources.jar* library will be created in the project's *"app/release"* directory.
 
+### Build min3d Aar
+
+The **min3d-debug.aar** module may need to be built. If so, then select the **"Make Module 'parts-base.min3d'"** sub-menu item found in the pull-down menu when **"Build"** is selected.
+
+This should build the __parts-base/min3d/build/outputs/aar/min3d-debug.arr__ package.
+
 ### Stage Jars
 
 Copy the *parts.jar* library to the other Magic Lantern projects that are dependent upon it. This can be done by running the ***"~/MagicLantern/mle-tools/scripts/stagelibs.py"*** python script. Pass in the name of the project, **parts-base**, to copy the jar library:
