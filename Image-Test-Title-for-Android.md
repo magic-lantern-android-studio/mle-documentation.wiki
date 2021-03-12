@@ -27,7 +27,7 @@ The Image Tets Title for Android has the following dependencies:
 
 To build the Magic Lantern Image Test title, first build the dependent core and parts libraries identified above.
 
-To build the title, *titles-imagetest*, open the existing Android Studio project found at *"~/MagicLantern/titles-imagetest"*. In the Android Studio launch screen, select **"Open an existing Android Studio project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/titles-imagetest"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the **"titles-imagetest"** project in the **"Project"** window (you may need to expand this Window to see the project. By default, the project should successfully build.
+To build the title, *titles-imagetest*, open the existing Android Studio project found at *"~/MagicLantern/titles-imagetest"*. In the Android Studio launch screen, select **"Open an Existing Project"**. In the **"Open File or Project"** dialog panel, navigate to *"~/MagicLantern/titles-imagetest"* directory and select **"OK"**. This will bring up the main Android Studio IDE, showing the **"titles-imagetest"** project in the **"Project"** window (you may need to expand this Window to see the project. By default, the project should successfully build.
 
 > Note: You may need to install the build tools and sync the project before the build is successful. The "Messages Gradle Sync" window will display an Error if this is the case.
 
