@@ -21,7 +21,7 @@ The Runtime Engine Library API documentation can be found in the form of Javadoc
 
 ### **API for Java Packages**
 
-API documentation for the Java packages are not currently available online. To generate the Javadoc using the Eclipse project for the Runtime Engine Library, simply follow these instructions: 
+API documentation for the Java packages are not currently available online. To generate the Javadoc using the Android Studio project for the Runtime Engine Library, simply follow these instructions: 
 
   1. In the _core-runtime_ project, select _Tools->Generate JavaDoc..._ in the main toolbar. 
   2. In the pop-up dialog, specify the directory where the documentation will be generated. We suggest ~/MagicLantern/core-runtime/doc.
