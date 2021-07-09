@@ -8,3 +8,37 @@ This page provides useful information on how to setup and configure the Android 
 # Configure Host Development Platform
 
 1. The Ubuntu 18.04 LTS 64-bit host development platform needs to be configured for USB debugging. Instructions for configuring the Linux platform can be found on the [Set up a device for development](https://developer.android.com/studio/run/device#setting-up) web page.
+
+# Troubleshooting
+
+## ADB Android Device Unauthorized
+
+If the command "_adb devices_" shows the device as unauthorized, then try the following:
+
+1. Check if authorized:
+
+<ANDROID_SDK_HOME>\platform-tools>adb devices
+List of devices attached
+4df798d76f98cf6d        unauthorized
+2. Revoke USB Debugging on phone
+
+If the device is shown as unauthorized, go to the developer options on the phone and click "Revoke USB debugging authorization" (tested with JellyBean & Samsung GalaxyIII).
+
+3. Restart ADB Server:
+
+Then restarted adb server
+
+adb kill-server
+adb start-server
+4. Reconnect the device
+
+The device will ask if you are agree to connect the computer id. You need to confirm it.
+
+5. Now Check the device
+
+It is now authorized!
+
+adb devices
+<ANDROID_SDK_HOME>\platform-tools>adb devices
+List of devices attached
+4df798d76f98cf6d        device
