@@ -42,8 +42,8 @@ If the device is shown as unauthorized, go to the developer options on the devic
 Restart the adb server by using:
 
 ~~~~
-adb kill-server
-adb start-server
+$ adb kill-server
+$ adb start-server
 ~~~~
 
 ### Reconnect the device
