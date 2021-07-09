@@ -1,9 +1,18 @@
 This page provides useful information on how to setup and configure the Android **adb** platform tool. It offers instructions on how to enable and use USB debugging.
 
+# Table of Contents
+
+* [Configure Android Device](#configure-android-device)
+* [Configure Host Development Platform](#configure-host-development-platform)
+* [Troubleshooting](#troubleshooting)
+  * [ADB Android Device Unauthorized](#adb-android-device-unauthorized)
+
 # Configure Android Device
 
+This section discusses how to configure the Android device for USB debugging.
+
 1. On the Android device (i.e. phone, tablet, etc.), enable the "Developer" options. Instructions for doing this can be found on the [Configure on-device developer options](https://developer.android.com/studio/debug/dev-options) web page.
-2. On the Android device, turn no "USB debugging". Instructions for doing this can also be found on the [Configure on-device developer options](https://developer.android.com/studio/debug/dev-options) web page.
+2. On the Android device, turn on "USB debugging". Instructions for doing this can also be found on the [Configure on-device developer options](https://developer.android.com/studio/debug/dev-options) web page.
 
 # Configure Host Development Platform
 
@@ -15,20 +24,21 @@ This page provides useful information on how to setup and configure the Android 
 
 If the command "_adb devices_" shows the device as unauthorized, then try the following:
 
-1. Check if the device is authorized.
-<br>
+### Check if the device is authorized
+
+Use the following:
 ~~~~
-<ANDROID_SDK_HOME>\platform-tools>adb devices
+$ adb devices
 List of devices attached
 4df798d76f98cf6d        unauthorized
 ~~~~
 
-2. Revoke USB Debugging on device.
-<br>
+### Revoke USB Debugging on device
+
 If the device is shown as unauthorized, go to the developer options on the device and click "Revoke USB debugging authorization".
 
-3. Restart ADB Server
-<br>
+### Restart ADB Server
+
 Restart the adb server by using:
 
 ~~~~
@@ -36,17 +46,16 @@ adb kill-server
 adb start-server
 ~~~~
 
-4. Reconnect the device
-<br>
+### Reconnect the device
+
 The device will ask if you agree to connect the computer id. You need to confirm it.
 
-5. Now Check the device
-<br>
+### Check the device
+
 ~~~~
-adb devices
-<ANDROID_SDK_HOME>\platform-tools>adb devices
+$ adb devices
 List of devices attached
 4df798d76f98cf6d        device
 ~~~~~
-<br>
+
 It is now authorized!
