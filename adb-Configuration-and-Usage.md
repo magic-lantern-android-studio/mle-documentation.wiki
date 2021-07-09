@@ -15,21 +15,21 @@ This page provides useful information on how to setup and configure the Android 
 
 If the command "_adb devices_" shows the device as unauthorized, then try the following:
 
-1. Check if authorized:
-
+1. Check if the device is authorized.
+<br>
 ~~~~
 <ANDROID_SDK_HOME>\platform-tools>adb devices
 List of devices attached
 4df798d76f98cf6d        unauthorized
 ~~~~
 
-2. Revoke USB Debugging on phone
+2. Revoke USB Debugging on device.
+<br>
+If the device is shown as unauthorized, go to the developer options on the device and click "Revoke USB debugging authorization".
 
-If the device is shown as unauthorized, go to the developer options on the phone and click "Revoke USB debugging authorization" (tested with JellyBean & Samsung GalaxyIII).
-
-3. Restart ADB Server:
-
-Then restarted adb server
+3. Restart ADB Server
+<br>
+Restart the adb server by using:
 
 ~~~~
 adb kill-server
@@ -37,16 +37,16 @@ adb start-server
 ~~~~
 
 4. Reconnect the device
-
+<br>
 The device will ask if you agree to connect the computer id. You need to confirm it.
 
 5. Now Check the device
-
-It is now authorized!
-
+<br>
 ~~~~
 adb devices
 <ANDROID_SDK_HOME>\platform-tools>adb devices
 List of devices attached
 4df798d76f98cf6d        device
 ~~~~~
+<br>
+It is now authorized!
