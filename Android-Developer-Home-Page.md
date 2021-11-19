@@ -3,6 +3,7 @@ Welcome to the Magic Lantern Android Developer Wiki. This tool is used to provid
 ## Table of Contents
 * [Build Instructions](#build-instructions)
   * [Magic Lantern SDK Components](#magic-lantern-sdk-components)
+* [Testing the Android Target](#testing-the-android-target)
 
 ## Build Instructions
 
