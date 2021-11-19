@@ -17,3 +17,12 @@ An **Actor** is the basic unit of action and presentation within a title. A **Ro
 The Magic Lantern Android SDK is currently available as Java JAR packages. The Java JAR packages are currently built using the Android Studio development environment. The instructions for building the SDK can be found at
 
   * [[SDK Build Environment for Android Platform]]
+
+## Testing the Android Target
+
+The following titles may be used to test the Magic Lantern Android Target:
+
+* Image Test Title
+* Cube Test Title
+* Model Test Title
+* HelloCube Title
