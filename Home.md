@@ -6,3 +6,7 @@ Additional Magic Lantern Android Studio Organization documentation can be found 
 
 The following wiki documentation for the Android platform is available:
 * [[Android Developer Home Page]]
+
+## Github Gists
+
+Magic Lantern gists (user and developer words of wisdom), can be found on the Github [WizzerWorks Gists](https://gist.github.com/WizzerWorks) web page.
